@@ -1,0 +1,23 @@
+# 本地工具与运行时
+.tools/
+devops/
+node_modules/
+web/node_modules/
+web/dist/
+server/devops-server.exe
+server/ops.db
+server/logs/
+server/uploads/
+*.log
+
+# 敏感配置
+server/config.prod.yaml
+web/.env.local
+web/.env.*.local
+
+# 其他
+功能需求.txt
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
